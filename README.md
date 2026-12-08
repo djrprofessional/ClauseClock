@@ -1,4 +1,4 @@
-# ClauseClock
+# ClauseClock ⏰
 
 **An explainable contract notice-window calculator for legal operations.**
 
